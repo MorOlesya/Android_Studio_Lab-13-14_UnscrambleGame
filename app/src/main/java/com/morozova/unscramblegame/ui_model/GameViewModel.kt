@@ -12,6 +12,7 @@ import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.asStateFlow
 import kotlinx.coroutines.flow.update
+import org.jetbrains.annotations.TestOnly
 
 class GameViewModel : ViewModel() {
     private val _uiState = MutableStateFlow(GameUiState())
@@ -94,4 +95,7 @@ class GameViewModel : ViewModel() {
         updateGameState(_uiState.value.score)
         updateUserGuess("")
     }
+
+
 }
+
